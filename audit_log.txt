@@ -1,0 +1,23 @@
+10:00 | ZoneA | Temp: 4.2°C | Humidity: 55% | HVAC: OFF
+10:00 | ZoneB | Temp: 7.5°C | Humidity: 58% | HVAC: OFF
+10:00 | ZoneC | Temp: -18.0°C | Humidity: 40% | HVAC: OFF
+10:02 | ZoneA | Temp: 4.5°C | Humidity: 56% | HVAC: OFF
+10:02 | ZoneB | Temp: 8.9°C | Humidity: 60% | HVAC: ON
+10:02 | ⚠️ ALERT: ZoneB breached threshold. Cooling Activated.
+10:02 | ZoneC | Temp: -17.5°C | Humidity: 41% | HVAC: OFF
+10:04 | ZoneA | Temp: 7.8°C | Humidity: 54% | HVAC: OFF
+10:04 | ZoneB | Temp: 9.4°C | Humidity: 61% | HVAC: ON
+10:04 | ⚠️ ALERT: ZoneB breached threshold. Cooling Activated.
+10:04 | ZoneC | Temp: -16.0°C | Humidity: 42% | HVAC: OFF
+10:06 | ZoneA | Temp: 5.1°C | Humidity: 53% | HVAC: OFF
+10:06 | ZoneB | Temp: 6.2°C | Humidity: 59% | HVAC: OFF
+10:06 | ZoneC | Temp: -19.0°C | Humidity: 39% | HVAC: OFF
+10:08 | ZoneA | Temp: 4.0°C | Humidity: 52% | HVAC: OFF
+10:08 | ZoneB | Temp: 5.9°C | Humidity: 57% | HVAC: OFF
+10:08 | ZoneC | Temp: -15.5°C | Humidity: 44% | HVAC: OFF
+10:10 | ZoneA | Temp: 8.9°C | Humidity: 60% | HVAC: ON
+10:10 | ⚠️ ALERT: ZoneA breached threshold. Cooling Activated.
+10:10 | ZoneB | Temp: 10.2°C | Humidity: 63% | HVAC: ON
+10:10 | ⚠️ ALERT: ZoneB breached threshold. Cooling Activated.
+10:10 | ZoneC | Temp: -14.0°C | Humidity: 45% | HVAC: ON
+10:10 | ⚠️ ALERT: ZoneC breached threshold. Cooling Activated.
